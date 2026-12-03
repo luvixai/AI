@@ -1,2 +1,1 @@
-# AI
-Top 6 viral 8K Face-Lock AI photo prompts for boys and girls—ready to unlock and copy for Gemini, ChatGPT, and Flux.
+LuvixAI brings together curated, high-detail 8K Face-Lock AI photo prompts designed for realistic portraits, party/festive looks, retro-modern concepts, and stylized illustrations. Each card includes a before/after preview, category filter, and one-tap prompt copy flow built for creators using AI image generators
